@@ -59,3 +59,101 @@ git log
 git add lol2.txt
 git commit -m "added-2nd-file"
 git log
+clear
+ls
+mkdir shell-script
+cd shell-script
+clear
+vim user_info.sh
+w
+who
+whoami
+vim user_info.sh
+bash user_info.sh
+vim user_info.sh
+bash user_info.sh
+vim user_info.sh
+bash user_info.sh
+vim user_info.sh
+bash user_info.sh
+vim user_info.sh
+bash user_info.sh 20
+vim user_info.sh
+clear
+ls
+vim file-read.sh
+bash file-read.sh
+clear
+ls
+vim system-snapshot.sh
+man date
+vim system-snapshot.sh
+bash system-snapshot.sh
+vim system-snapshot.sh
+man date
+vim system-snapshot.sh
+bash system-snapshot.sh
+vim system-snapshot.sh
+bash system-snapshot.sh
+vim system-snapshot.sh
+bash system-snapshot.sh
+vim system-snapshot.sh
+bash system-snapshot.sh
+vim system-snapshot.sh
+bash system-snapshot.sh
+clear
+ls
+vim Calculator.sh
+bash Calculator.sh
+vim Calculator.sh
+bash Calculator.sh
+vim Calculator.sh
+bash Calculator.sh
+vim Calculator.sh
+bash Calculator.sh
+vim Calculator.sh
+clear
+bash Calculator.sh
+vim Calculator.sh
+bash Calculator.sh
+clear
+vim Calculator.sh
+bash Calculator.sh
+vim Calculator.sh
+bash Calculator.sh
+service
+service status
+clear
+lcear
+clear
+ls
+git status
+git init.
+git init .
+ls -a
+git add "devops-learning"
+git add -m "devops-learning"
+git add .
+git commit -m "devops-learning"
+git status
+git log
+git remote -v
+git push origin master https://github.com/anurag1352/devops-learning.git
+git branch main
+git status
+git clone https://github.com/anurag1352/devops-learning.git
+ls
+cd devops-learning
+ls
+cd ..
+git push origin master https://github.com/anurag1352/devops-learning.git
+git remote add origin https://github.com/anurag1352/devops-learning.git
+git push origin master https://github.com/anurag1352/devops-learning.git
+clear
+git remote add origin master https://github.com/anurag1352/devops-learning.git
+git remote set-url origin https://github.com/anurag1352/devops-learning.git
+git status
+ls
+rm -rf devops-learning
+ls
+git status
